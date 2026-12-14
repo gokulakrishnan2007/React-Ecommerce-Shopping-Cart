@@ -5,7 +5,7 @@ import productsData from './assets/data/ProductData.js'
 import Header from './assets/component/Header'
 import Banner from './assets/component/Banner'
 import ProductList from './assets/component/ProductList'
-import Cart from './assets/component/Cart'
+import Cart from "./assets/component/Card";
 
 import './App.css'
 const App = () => {
